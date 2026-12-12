@@ -75,6 +75,8 @@
     Для того, чтобы постмотреть URL удалённого репозитория:
         $ git remote get-url origin
         :: https://github.com/YakuninSergey/learning-notes.git
+    Чтобы поменять URL удалённого репозитория используется команда:
+    $ git remote set-url origin <корректный URL>
 
 
 # Подготовить файлы к сохранению 
